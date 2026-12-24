@@ -6,7 +6,7 @@
 
 轻量 Windows 便携工具 · 文件夹分类 · 即时搜索 · 本地 JSON 存储
 
-[下载 MyVault.exe](../../raw/refs/heads/main/MyVault.exe) · [功能与用法](#功能与用法) · [反馈问题](../../issues)
+[下载 Windows 便携 ZIP](https://github.com/jiu-ze/MyVault/releases/latest/download/MyVault-Windows.zip) · [下载 EXE](https://github.com/jiu-ze/MyVault/releases/latest/download/MyVault.exe) · [全部版本](https://github.com/jiu-ze/MyVault/releases) · [功能与用法](#功能与用法) · [反馈问题](../../issues)
 
 </div>
 
@@ -38,7 +38,7 @@ MyVault 是一个 Windows 桌面账号与链接管理工具。你可以建立自
 
 ## 下载与运行
 
-1. 点击顶部 **下载 MyVault.exe**，保存程序。也可在仓库文件列表打开 MyVault.exe 后点击 Download raw file。
+1. 点击顶部 **下载 Windows 便携 ZIP**，保存后解压。也可以直接下载 EXE。请下载 Release 下的 MyVault-Windows.zip 或 MyVault.exe，Source code 附件不是推荐的运行包。
 2. 新建一个自己可写的文件夹，例如 Documents 下的 MyVault，将 EXE 放进去。
 3. 双击 MyVault.exe 启动。
 4. 首次运行会在 EXE 旁自动创建空的 accounts.json。
